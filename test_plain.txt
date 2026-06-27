@@ -1,0 +1,2 @@
+This is a test message for FEAL-NX encryption! 
+Additional line with some data. 
